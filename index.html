@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head> 
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Go to home">
+        <span class="brand-mark">RG</span>
+        <span>Rochelle Garcia</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Rochelle's Portfolio</p>
+        <h1>Explore the Real World full of Innovation and Creation.</h1>
+        <p class="hero-text">
+          As third-year Computer Science student, I am passionate about creating innovative solutions that make a difference. With a strong foundation in programming and problem-solving, I am eager to contribute my skills to real-world projects and collaborate with like-minded individuals. Let's connect and explore how we can bring ideas to life together!
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">View Projects</a>
+          <a class="button button-ghost" href="#contact">Start a Project</a>
+        </div>
+      </div>
+
+      <div class="hero-panel reveal" aria-label="Portfolio preview">
+        <div class="floating-card card-one">
+          <span>Featured</span>
+          <strong>Identity</strong>
+        </div>
+        <div class="portfolio-window">
+          <div class="window-top">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="window-grid">
+            <div class="tile tall">
+              <img src="a1f6ea0dc659ea99053cbfbcbb210a19.jpg" alt="Lilac Dreamer color palette">
+            </div>
+            <div class="tile lavender"></div>
+            <div class="tile pink"></div>
+            <div class="tile blue"></div>
+          </div>
+        </div>
+        <div class="floating-card card-two">
+          <span>Available</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section intro-strip reveal" aria-label="Highlights">
+      <div>
+        <span>0</span>
+        <p>Projects launched</p>
+      </div>
+      <div>
+        <span>0</span>
+        <p>Creative services</p>
+      </div>
+      <div>
+        <span>0</span>
+        <p>Satisfaction</p>
+      </div>
+      <div>
+        <span>0</span>
+        <p>Feedback</p>
+      </div>
+    </section>
+
+    <section class="section work" id="work">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Selected Projects</p>
+        <h2>Working Projects with descriptions</h2>
+      </div>
+
+      <div class="filter-bar reveal" role="list" aria-label="Project filters">
+        <button class="filter-button active" type="button" data-filter="all">All</button>
+        <button class="filter-button" type="button" data-filter="brand">Brand</button>
+        <button class="filter-button" type="button" data-filter="web">Web</button>
+        <button class="filter-button" type="button" data-filter="content">Content</button>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card reveal" data-category="brand">
+          <div class="project-art art-one">
+            <span>01</span>
+          </div>
+          <div class="project-body">
+            <h3>Personal Portfolio</h3>
+            <button class="text-button" type="button" data-modal="Portfolio| This project is about student portfolio, like the abouts and projects. This is one of my projects that I learn at school.">View details</button>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="web">
+          <div class="project-art art-two">
+            <span>02</span>
+          </div>
+          <div class="project-body">
+            <h3>Task Manager</h3>
+            <button class="text-button" type="button" data-modal="Creating Task| We have this project when I was second-year student. This project is creating and deleteng task in PHP.">View details</button>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="content">
+          <div class="project-art art-three">
+            <span>03</span>
+          </div>
+          <div class="project-body">
+            <h3>Student Portal</h3>
+            <button class="text-button" type="button" data-modal="CHCCI Portal|This is our case study in finals in the second-year. One of the features of it the login, student grades and some of the student deatils.">View details</button>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="web">
+          <div class="project-art art-four">
+            <span>04</span>
+          </div>
+          <div class="project-body">
+            <h3>Canva</h3>
+            <button class="text-button" type="button" data-modal="E-commerce|I started to explore the wolrd of e-commerce and canva designing. I hope this is a good start.">View details</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section split" id="about">
+     <div class="about-visual reveal">
+  <div class="portrait-frame">
+    <!-- Your Profile Picture -->
+    <img src="1764689144644.jpg" alt="Rochelle Garcia" class="profile-image">
+  </div>
+  <!-- Resume Button -->
+    <a href="resume.pdf" download class="button button-primary resume-btn">
+      Download Resume
+    </a>
+</div>
+        </div>
+      </div>
+      <div class="about-copy reveal">
+        <p class="eyebrow">About the designer</p>
+        <h2>Rose Tita Rochelle Garcia</h2>
+        <p>
+          This portfolio is a used in projects and building structure. I'm happy to have collaboration with you.
+        </p>
+        <div class="skill-list">
+          <span>Front-end Developer</span>
+          <span>Web Design</span>
+          <span>UI Design</span>
+          <span>Team Collaboration</span>
+          <span>Social Skills</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Updated Projects</p>
+        <h2>Thoughtful ideas and future projects to launch.</h2>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card reveal">
+          <span>01</span>
+          <h3>Development of Games</h3>
+          <p>Looking forward to develop this kind of work or project.</p>
+        </article>
+        <article class="service-card reveal">
+          <span>02</span>
+          <h3>Portfolio Websites</h3>
+          <p>Responsive pages with elegant layouts, organized content, smooth interactions, and clear calls to action.</p>
+        </article>
+        <article class="service-card reveal">
+          <span>03</span>
+          <h3>Content Kits</h3>
+          <p>Reusable social templates, campaign ideas, launch graphics, and storytelling systems for your audience.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section process">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Process</p>
+        <h2>A clear path keeps the dreamy parts grounded.</h2>
+      </div>
+      <div class="timeline reveal">
+        <div class="timeline-item active">
+          <button type="button">Discover</button>
+          <p>We define your goals, audience, references, and the feeling your brand should leave behind.</p>
+        </div>
+        <div class="timeline-item">
+          <button type="button">Design</button>
+          <p>Concepts become polished visuals, page layouts, assets, and flexible design rules.</p>
+        </div>
+        <div class="timeline-item">
+          <button type="button">Launch</button>
+          <p>Final files are prepared, responsive details are checked, and your project is ready to share.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonial reveal">
+      <div class="quote-mark">"</div>
+      <blockquote>
+        Dont't Let Fear Stop You, From Discovering What You're Capable Of.
+      </blockquote>
+      <p>-unknown</p>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="contact-copy reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Have a project in mind?</h2>
+        <p>Send a short message and this form will show a friendly confirmation. Replace the demo behavior with your email service when you are ready.</p>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm">
+        <label>
+          Name
+          <input type="text" name="name" placeholder="Your name" required>
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="you@example.com" required>
+        </label>
+        <label>
+          Project type
+          <select name="project" required>
+            <option value="">Choose one</option>
+            <option>Brand identity</option>
+            <option>Portfolio website</option>
+            <option>Content kit</option>
+            <option>Other creative project</option>
+          </select>
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="5" placeholder="Tell me about your idea" required></textarea>
+        </label>
+        <button class="button button-primary" type="submit">Send Message</button>
+        <p class="form-note" id="formNote" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <div class="modal" id="projectModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" type="button" data-close-modal aria-label="Close project details">x</button>
+      <p class="eyebrow">Project details</p>
+      <h2 id="modalTitle"></h2>
+      <p id="modalText"></p>
+    </div>
+  </div>
+
+  <footer class="footer">
+  <p>Copyright 2026 Rochelle's Portfolio. Rochelle Garcia.</p>
+  <a href="#" id="backTop">Back to top ↑</a>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
